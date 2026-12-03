@@ -1,0 +1,9 @@
+﻿79db75a | I Komang Gede Sugiri Putra | 2026-11-25 | Tambah tangkapan layar bukti
+4220760 | I Komang Gede Sugiri Putra | 2026-11-25 | Tambah hasil uji dan log sesi ASan
+8fd69f1 | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah README dan Makefile
+fdb1992 | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah pengujian otomatis
+721053f | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah menu interaktif dan main
+9bde38e | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah modul laporan (F7) dan penyimpanan berkas
+136fb53 | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah modul anggota dan transaksi (F2, F3, F4, F8)
+c9a4580 | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah modul buku (F1, F5, F6)
+b5f73da | I Komang Gede Sugiri Putra | 2026-11-23 | Tambah header sipus.h dan modul utilitas
