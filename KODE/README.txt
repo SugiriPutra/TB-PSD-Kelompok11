@@ -8,7 +8,7 @@ Kelas      : Pemrograman Struktur Data Kelas B
 Anggota 1  : I Komang Gede Sugiri Putra - 260530911009
 Anggota 2  : I Komang Jaga Dananjaya    - 260530911146
 Repositori : https://github.com/SugiriPutra/TUGAS-BESAR-PEMROG.git
-Video demo : [isi tautan video demo di sini]
+Video demo : lihat tautan_video.txt
 
 
 1. TENTANG PROGRAM
@@ -26,17 +26,17 @@ Kapasitas awal setiap array adalah 4 dan digandakan otomatis saat penuh.
 --------------------------------------------------------------------------------
 Struktur repositori:
   TUGAS-BESAR-PEMROG/
-    KODE/                 seluruh kode program (README.txt dan Makefile ada di sini)
-    BUKTI/                bukti pengujian
+    kode/                 seluruh kode program (README.txt dan Makefile ada di sini)
+    bukti/                bukti pengujian
     Laporan TB SiPus.docx laporan tugas besar
     riwayat_commit.txt    riwayat commit
 
 PENTING: semua perintah kompilasi dan menjalankan program di dokumen ini
-dijalankan DI DALAM folder KODE. Dari folder utama repositori, make dan g++
+dijalankan DI DALAM folder kode. Dari folder utama repositori, make dan g++
 tidak menemukan berkas .cpp (error "No makefile found" / "No such file").
-  cd TUGAS-BESAR-PEMROG/KODE
+  cd TUGAS-BESAR-PEMROG/kode
 
-Isi folder KODE (satu folder, tanpa subfolder):
+Isi folder kode (satu folder, tanpa subfolder):
   sipus.h        konstanta, struct, dan prototipe semua fungsi
   util.cpp       fungsi bantu: string, tanggal, validasi, pembacaan masukan
   buku.cpp       Modul Buku      : F1 (kelola), F5 (cari), F6 (urut)
@@ -50,8 +50,8 @@ Isi folder KODE (satu folder, tanpa subfolder):
   Makefile       perintah kompilasi singkat (opsional)
   .gitignore     daftar berkas yang tidak ikut diunggah ke Git
 
-Bukti pengujian (folder BUKTI/, satu tingkat di atas KODE):
-  Hasil Uji.png            tangkapan layar hasil uji (68 / 68 kasus uji lulus)
+Bukti pengujian (folder bukti/, satu tingkat di atas kode):
+  hasil_uji.png            tangkapan layar hasil uji (68 / 68 kasus uji lulus)
   hasil_asan_valgrind.png  tangkapan layar hasil uji memori (ASan)
   hasil_uji.txt            keluaran program uji   (dibuat dengan: make bukti-uji)
   hasil_asan.txt           keluaran uji_asan      (dibuat dengan: make bukti)
@@ -71,7 +71,7 @@ Dua berkas .txt di atas baru ada setelah perintah pembuatnya dijalankan.
 
 4. KOMPILASI
 --------------------------------------------------------------------------------
-Jalankan di folder KODE (cd KODE). Tidak boleh ada error maupun warning.
+Jalankan di folder kode (cd kode). Tidak boleh ada error maupun warning.
 
 4.1 Program utama
   g++ -std=c++17 -Wall -Wextra -o sipus main.cpp menu.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp berkas.cpp util.cpp
@@ -84,8 +84,8 @@ Jalankan di folder KODE (cd KODE). Tidak boleh ada error maupun warning.
   make run      membuat lalu menjalankan program utama
   make uji      membuat lalu menjalankan 68 kasus uji
   make asan     uji memori dengan AddressSanitizer + UBSan (Linux/WSL)
-  make bukti    simpan hasil ASan ke ../BUKTI/hasil_asan.txt
-  make bukti-uji  simpan hasil uji biasa ke ../BUKTI/hasil_uji.txt
+  make bukti    simpan hasil ASan ke ../bukti/hasil_asan.txt
+  make bukti-uji  simpan hasil uji biasa ke ../bukti/hasil_uji.txt
   make riwayat  buat ../riwayat_commit.txt dari git log
   make clean    hapus hasil kompilasi dan berkas data sementara
   make help     tampilkan daftar target
@@ -109,7 +109,7 @@ Jika make clean tidak berjalan di PowerShell, hapus manual:
     Linux      : rm sipus_data.txt
 
 Menjalankan di Ubuntu (WSL) dari proyek yang ada di drive Windows:
-  cd "/mnt/c/Users/<nama-pengguna>/.../TUGAS-BESAR-PEMROG/KODE"   (beri tanda kutip jika ada spasi)
+  cd "/mnt/c/Users/<nama-pengguna>/.../TUGAS-BESAR-PEMROG/kode"   (beri tanda kutip jika ada spasi)
 
 
 6. FITUR DAN MENU
@@ -170,21 +170,21 @@ dipakai tidak berubah.
 10.1 Pengujian otomatis (68 kasus, semua lulus)
   Kelompok : F1 (11), F2 (6), F3 (9), F4 (11), F5 (8), F6 (4), F7 (6), F8 (4),
              simpan/muat berkas (6), memori dan data contoh (3).
-  Kompilasi lalu jalankan program uji (lihat 4.2), di folder KODE:
+  Kompilasi lalu jalankan program uji (lihat 4.2), di folder kode:
     Windows : .\uji.exe
     Linux   : ./uji
-  Simpan keluarannya ke ../BUKTI/hasil_uji.txt:
+  Simpan keluarannya ke ../bukti/hasil_uji.txt:
     Linux / WSL / MSYS2 : make bukti-uji
     Windows PowerShell  : (jangan memakai > di PowerShell 5.1, hasilnya UTF-16)
-      New-Item -ItemType Directory -Force ..\BUKTI | Out-Null
-      .\uji.exe | Out-File -Encoding utf8 ..\BUKTI\hasil_uji.txt
+      New-Item -ItemType Directory -Force ..\bukti | Out-Null
+      .\uji.exe | Out-File -Encoding utf8 ..\bukti\hasil_uji.txt
 
 10.2 Pengujian memori (Linux / WSL)
     g++ -std=c++17 -Wall -Wextra -g -fsanitize=address,undefined -o uji_asan uji.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp berkas.cpp util.cpp
-    mkdir -p ../BUKTI
-    ./uji_asan > ../BUKTI/hasil_asan.txt 2>&1; echo "kode keluar uji_asan: $?"
-    tail -4 ../BUKTI/hasil_asan.txt
-    grep -c -E "ERROR|runtime error|leak" ../BUKTI/hasil_asan.txt
+    mkdir -p ../bukti
+    ./uji_asan > ../bukti/hasil_asan.txt 2>&1; echo "kode keluar uji_asan: $?"
+    tail -4 ../bukti/hasil_asan.txt
+    grep -c -E "ERROR|runtime error|leak" ../bukti/hasil_asan.txt
   Hasil yang diharapkan: kode keluar 0, "68 / 68 kasus uji lulus", dan angka 0.
   (Perintah yang sama tersedia sebagai: make bukti)
 

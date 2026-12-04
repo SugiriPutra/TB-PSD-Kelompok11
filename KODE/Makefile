@@ -2,8 +2,8 @@
 #
 # Pemakaian:  make [target]      (daftar target: make help)
 #
-# PENTING: jalankan make dari DALAM folder KODE (folder yang berisi berkas .cpp):
-#            cd KODE
+# PENTING: jalankan make dari DALAM folder kode (folder yang berisi berkas .cpp):
+#            cd kode
 #            make run
 #
 # Catatan:
@@ -17,8 +17,8 @@ CXX       = g++
 CXXFLAGS  = -std=c++17 -Wall -Wextra
 ASANFLAGS = -g -fsanitize=address,undefined
 
-# Folder bukti dan riwayat commit ada satu tingkat di atas folder KODE.
-BUKTI     = ../BUKTI
+# Folder bukti dan riwayat commit ada satu tingkat di atas folder kode.
+BUKTI     = ../bukti
 RIWAYAT   = ../riwayat_commit.txt
 
 ifeq ($(OS),Windows_NT)
@@ -57,7 +57,7 @@ build-asan:
 asan: build-asan
 	./uji_asan$(EXE)
 
-# Menyimpan hasil uji ASan ke ../BUKTI/hasil_asan.txt, lalu menampilkan ringkasannya.
+# Menyimpan hasil uji ASan ke ../bukti/hasil_asan.txt, lalu menampilkan ringkasannya.
 # Angka terakhir (jumlah baris ERROR/runtime error/leak) harus 0.
 bukti: build-asan
 	mkdir -p $(BUKTI)
@@ -65,7 +65,7 @@ bukti: build-asan
 	tail -4 $(BUKTI)/hasil_asan.txt
 	grep -c -E "ERROR|runtime error|leak" $(BUKTI)/hasil_asan.txt || true
 
-# Menyimpan keluaran program uji biasa ke ../BUKTI/hasil_uji.txt.
+# Menyimpan keluaran program uji biasa ke ../bukti/hasil_uji.txt.
 bukti-uji: uji.o $(OBJ)
 	$(CXX) $(CXXFLAGS) -o uji$(EXE) $^
 	mkdir -p $(BUKTI)
@@ -86,7 +86,7 @@ help:
 	@echo "  make run        membuat lalu menjalankan program utama"
 	@echo "  make uji        membuat lalu menjalankan 68 kasus uji"
 	@echo "  make asan       uji memori: AddressSanitizer + UBSan (Linux/WSL)"
-	@echo "  make bukti      simpan hasil ASan ke ../BUKTI/hasil_asan.txt"
-	@echo "  make bukti-uji  simpan hasil uji biasa ke ../BUKTI/hasil_uji.txt"
+	@echo "  make bukti      simpan hasil ASan ke ../bukti/hasil_asan.txt"
+	@echo "  make bukti-uji  simpan hasil uji biasa ke ../bukti/hasil_uji.txt"
 	@echo "  make riwayat    buat ../riwayat_commit.txt dari git log"
 	@echo "  make clean      hapus hasil kompilasi dan berkas data sementara"
