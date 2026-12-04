@@ -7,7 +7,7 @@ Kelompok   : 11
 Kelas      : Pemrograman Struktur Data Kelas B
 Anggota 1  : I Komang Gede Sugiri Putra - 260530911009
 Anggota 2  : I Komang Jaga Dananjaya    - 260530911146
-Repositori : https://github.com/SugiriPutra/TUGAS-BESAR-PEMROG.git
+Repositori : https://github.com/SugiriPutra/TB-PSD-Kelompok11.git
 Video demo : lihat tautan_video.txt
 
 
