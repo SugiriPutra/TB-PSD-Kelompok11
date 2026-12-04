@@ -202,5 +202,7 @@ dipakai tidak berubah.
 
 12. ALAT BANTU
 --------------------------------------------------------------------------------
-Claude (Anthropic) digunakan sebagai alat bantu untuk menyusun kode program,
-kasus uji, dan dokumentasi. [sesuaikan dengan penggunaan yang sebenarnya]
+Claude AI (Anthropic) digunakan sebagai alat bantu untuk menyusun kode program dan
+kasus uji. Konsultasi ketika ada kesalahan  dalam menjalankan kode program, terutama pada saat 
+mengkonfigurasikan Linux dan ketika ada hal yang belum dimengerti. Penyusunan readme dan makefile
+berpatokan dengan apa yang sudah dirangkum oleh claude.
