@@ -1,7 +1,5 @@
 f9e2c5d | I Komang Gede Sugiri Putra | 2026-12-06 | update : laporan dan tautan video
 c994b9e | I Komang Gede Sugiri Putra | 2026-12-05 | update : riwayat commit
-a8791f0 | I Komang Gede Sugiri Putra | 2026-12-05 | update : riwayat commit
-e192f37 | I Komang Gede Sugiri Putra | 2026-12-05 | update : riwayat commit
 c32d5f1 | I Komang Gede Sugiri Putra | 2026-12-05 | Update : Berkas bagian anggota
 53a0628 | I Komang Jaga Dananjaya    | 2026-12-04 | update : modifikasi laporan dan bukti hasil asan
 9a3227e | I Komang Gede Sugiri Putra | 2026-12-04 | update : hapus file laporan awal dan pasang file laporan baru
