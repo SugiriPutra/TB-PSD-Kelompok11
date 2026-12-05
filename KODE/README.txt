@@ -28,7 +28,7 @@ Struktur repositori:
   TUGAS-BESAR-PEMROG/
     kode/                 seluruh kode program (README.txt dan Makefile ada di sini)
     bukti/                bukti pengujian
-    Laporan TB SiPus.docx laporan tugas besar
+    Laporan-Kelompok11    laporan tugas besar
     riwayat_commit.txt    riwayat commit
 
 PENTING: semua perintah kompilasi dan menjalankan program di dokumen ini
