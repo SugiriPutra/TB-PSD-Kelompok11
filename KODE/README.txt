@@ -202,7 +202,11 @@ dipakai tidak berubah.
 
 12. ALAT BANTU
 --------------------------------------------------------------------------------
-Claude AI (Anthropic) digunakan sebagai alat bantu untuk menyusun kode program dan
-kasus uji. Konsultasi ketika ada kesalahan  dalam menjalankan kode program, terutama pada saat 
-mengkonfigurasikan Linux dan ketika ada hal yang belum dimengerti. Penyusunan readme dan makefile
-berpatokan dengan apa yang sudah dirangkum oleh claude.
+Pemanfaatan perangkat AI generatif (Claude AI oleh Anthropic dan Google Gemini) 
+dalam Tugas Besar ini difokuskan sebagai asisten pemecahan masalah (troubleshooting) 
+dan perancangan struktur proyek. Konsultasi dilakukan untuk menangani kendala teknis 
+pada instalasi sistem operasi Ubuntu, integrasi lingkungan pengembangan dengan VS Code, 
+serta konfigurasi kontrol versi Git menuju GitHub. 
+Selain membantu penyelesaian eror selama implementasi kode program, 
+rangkuman diskusi bersama AI turut digunakan sebagai referensi dalam menyusun skenario kasus uji, 
+dokumentasi README.md, serta otomatisasi kompilasi menggunakan Makefile.

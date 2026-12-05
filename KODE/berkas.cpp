@@ -175,9 +175,9 @@ bool isiDataContoh(DaftarBuku& b, DaftarAnggota& a, DaftarTransaksi& t) {
         {"BK-008", "Etika Profesi TI", "Komang Adi", 4, 2023, 2, 0},
     };
     const Anggota anggota[] = {
-        {"AG-001", "Ayu Lestari", "Teknologi Informasi", 0},
-        {"AG-002", "Gede Pratama", "Teknologi Informasi", 0},
-        {"AG-003", "Made Dewi", "Sistem Informasi", 0},
+        {"AG-001", "Ayu jegeg", "Teknologi Informasi", 0},
+        {"AG-002", "Danan jaya", "Teknologi Informasi", 0},
+        {"AG-003", "Sugiri Putra", "Sistem Informasi", 0},
         {"AG-004", "Ketut Wirawan", "Teknologi Informasi", 0},
     };
     const ContohPinjam pinjam[] = {
