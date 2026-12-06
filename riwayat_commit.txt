@@ -1,11 +1,14 @@
+11fd141 | I Komang Gede Sugiri Putra | 2026-12-06 | Merge branch 'main' of https://github.com/SugiriPutra/TB-PSD-Kelompok11
+3d3c9d4 | I Komang Jaga Dananjaya    | 2026-12-06 | update : perbaikan readme dan tambah beberapa komponen tambahan
+5162957 | I Komang Gede Sugiri Putra | 2026-12-06 | Update report file name in README.txt
 f9e2c5d | I Komang Gede Sugiri Putra | 2026-12-06 | update : laporan dan tautan video
-c994b9e | I Komang Gede Sugiri Putra | 2026-12-05 | update : riwayat commit
+c994b9e | I Komang Jaga Dananjaya    | 2026-12-05 | update : riwayat commit
 c32d5f1 | I Komang Gede Sugiri Putra | 2026-12-05 | Update : Berkas bagian anggota
 53a0628 | I Komang Jaga Dananjaya    | 2026-12-04 | update : modifikasi laporan dan bukti hasil asan
 9a3227e | I Komang Gede Sugiri Putra | 2026-12-04 | update : hapus file laporan awal dan pasang file laporan baru
 18990ac | I Komang Jaga Dananjaya    | 2026-12-04 | update : perbaruan dan penghapusan file
 ada6df2 | I Komang Gede Sugiri Putra | 2026-12-04 | update : perbarui file makefile dan readme
-9abc8ef | I Komang Gede Sugiri Putra | 2026-12-03 | Update: update penamaan file
+9abc8ef | I Komang Jaga Dananjaya    | 2026-12-03 | Update: update penamaan file
 90f4ec0 | I Komang Gede Sugiri Putra | 2026-12-03 | update : update riwayat commit
 25ceb31 | I Komang Jaga Dananjaya    | 2026-12-03 | update : edit riwayat commit
 ac95233 | I Komang Gede Sugiri Putra | 2026-12-03 | update : laporan awal
