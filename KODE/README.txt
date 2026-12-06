@@ -25,11 +25,11 @@ Kapasitas awal setiap array adalah 4 dan digandakan otomatis saat penuh.
 2. ISI REPOSITORI
 --------------------------------------------------------------------------------
 Struktur repositori:
-  TB-PSD-Kelompok11/
-    kode/                   seluruh kode program (README.txt dan Makefile ada di sini)
-    bukti/                  bukti pengujian
-    Laporan-Kelompok11.pdf  laporan tugas besar (PDF)
-    riwayat_commit.txt      riwayat commit
+  TUGAS-BESAR-PEMROG/
+    kode/                 seluruh kode program (README.txt dan Makefile ada di sini)
+    bukti/                bukti pengujian
+    Laporan TB SiPus.docx laporan tugas besar
+    riwayat_commit.txt    riwayat commit
 
 PENTING: semua perintah kompilasi dan menjalankan program di dokumen ini
 dijalankan DI DALAM folder kode. Dari folder utama repositori, make dan g++
