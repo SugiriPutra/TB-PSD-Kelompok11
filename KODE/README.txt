@@ -25,16 +25,16 @@ Kapasitas awal setiap array adalah 4 dan digandakan otomatis saat penuh.
 2. ISI REPOSITORI
 --------------------------------------------------------------------------------
 Struktur repositori:
-  TUGAS-BESAR-PEMROG/
-    kode/                 seluruh kode program (README.txt dan Makefile ada di sini)
-    bukti/                bukti pengujian
-    Laporan TB SiPus.docx laporan tugas besar
-    riwayat_commit.txt    riwayat commit
+  TB-PSD-Kelompok11/
+    kode/                   seluruh kode program (README.txt dan Makefile ada di sini)
+    bukti/                  bukti pengujian
+    Laporan-Kelompok11.pdf  laporan tugas besar (PDF)
+    riwayat_commit.txt      riwayat commit
 
 PENTING: semua perintah kompilasi dan menjalankan program di dokumen ini
 dijalankan DI DALAM folder kode. Dari folder utama repositori, make dan g++
 tidak menemukan berkas .cpp (error "No makefile found" / "No such file").
-  cd TUGAS-BESAR-PEMROG/kode
+  cd TB-PSD-Kelompok11/kode
 
 Isi folder kode (satu folder, tanpa subfolder):
   sipus.h        konstanta, struct, dan prototipe semua fungsi
@@ -52,10 +52,13 @@ Isi folder kode (satu folder, tanpa subfolder):
 
 Bukti pengujian (folder bukti/, satu tingkat di atas kode):
   hasil_uji.png            tangkapan layar hasil uji (68 / 68 kasus uji lulus)
-  hasil_asan_valgrind.png  tangkapan layar hasil uji memori (ASan)
+  hasil_asan_valgrind.png  tangkapan layar hasil uji memori (AddressSanitizer):
+                           (1) program uji, (2) satu sesi program utama
+                           yang memakai seluruh menu
   hasil_uji.txt            keluaran program uji   (dibuat dengan: make bukti-uji)
   hasil_asan.txt           keluaran uji_asan      (dibuat dengan: make bukti)
-Dua berkas .txt di atas baru ada setelah perintah pembuatnya dijalankan.
+  sesi_asan.txt            rekaman sesi program utama dengan ASan (lihat 10.3)
+Tiga berkas .txt di atas baru ada setelah perintah pembuatnya dijalankan.
 
 
 3. KEBUTUHAN
@@ -109,7 +112,7 @@ Jika make clean tidak berjalan di PowerShell, hapus manual:
     Linux      : rm sipus_data.txt
 
 Menjalankan di Ubuntu (WSL) dari proyek yang ada di drive Windows:
-  cd "/mnt/c/Users/<nama-pengguna>/.../TUGAS-BESAR-PEMROG/kode"   (beri tanda kutip jika ada spasi)
+  cd "/mnt/c/Users/<nama-pengguna>/.../TB-PSD-Kelompok11/kode"   (beri tanda kutip jika ada spasi)
 
 
 6. FITUR DAN MENU
@@ -189,6 +192,17 @@ dipakai tidak berubah.
   (Perintah yang sama tersedia sebagai: make bukti)
 
 
+10.3 Sesi program utama dengan ASan (Linux / WSL), di folder kode
+    g++ -std=c++17 -Wall -Wextra -g -fsanitize=address,undefined -o sipus_asan main.cpp menu.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp berkas.cpp util.cpp
+    mkdir -p ../bukti
+    ./sipus_asan 2>&1 | tee ../bukti/sesi_asan.txt
+    echo "kode keluar sipus_asan: ${PIPESTATUS[0]}"
+    grep -c -E "ERROR|runtime error|leak" ../bukti/sesi_asan.txt
+  Pakai seluruh menu (mulai dari menu 8 -> 3), lalu keluar lewat menu 0.
+  Hasil yang diharapkan: kode keluar 0 dan angka 0 (tidak ada pesan
+  AddressSanitizer / LeakSanitizer).
+
+
 11. CATATAN DAN ASUMSI
 --------------------------------------------------------------------------------
 - Binary search membutuhkan array terurut; menu mengurutkan array menurut kode
@@ -202,11 +216,16 @@ dipakai tidak berubah.
 
 12. ALAT BANTU
 --------------------------------------------------------------------------------
-Pemanfaatan perangkat AI generatif (Claude AI oleh Anthropic dan Google Gemini) 
-dalam Tugas Besar ini difokuskan sebagai asisten pemecahan masalah (troubleshooting) 
-dan perancangan struktur proyek. Konsultasi dilakukan untuk menangani kendala teknis 
-pada instalasi sistem operasi Ubuntu, integrasi lingkungan pengembangan dengan VS Code, 
-serta konfigurasi kontrol versi Git menuju GitHub. 
-Selain membantu penyelesaian eror selama implementasi kode program, 
-rangkuman diskusi bersama AI turut digunakan sebagai referensi dalam menyusun skenario kasus uji, 
-dokumentasi README.md, serta otomatisasi kompilasi menggunakan Makefile.
+Perangkat AI generatif yang digunakan dalam Tugas Besar ini: Claude (Anthropic)
+dan Google Gemini.
+
+- Claude digunakan untuk membantu menyusun kode program (seluruh berkas .h dan
+  .cpp), berkas pengujian uji.cpp, dokumentasi (README.txt, Makefile, dan draf
+  laporan), serta mengatasi kendala teknis pada pemasangan Ubuntu (WSL),
+  VS Code, dan Git/GitHub.
+- Claude dan Google Gemini juga digunakan sebagai asisten pemecahan masalah
+  (troubleshooting) dan perancangan struktur proyek.
+
+Kode yang dikumpulkan telah dijalankan dan diuji oleh kelompok: 68 kasus uji
+otomatis lulus dan pengujian AddressSanitizer tidak menemukan kesalahan maupun
+kebocoran memori.
